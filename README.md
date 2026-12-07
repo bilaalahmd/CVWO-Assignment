@@ -1,1 +1,8 @@
 # CVWO-Assignment
+
+
+
+
+
+
+AI USAGE:
